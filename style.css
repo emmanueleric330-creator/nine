@@ -1,0 +1,34 @@
+
+body{
+    background-color: beige;
+    padding: 4pc 22pc;
+    margin: 0pc 0pc;
+    
+}
+.max{
+    display: flex;
+    padding: 2px 1px;
+    margin:0em 0em;
+    
+
+}
+
+#max{
+    background-color: blue;
+    padding: 1pc 2pc;
+    margin: 0pc 0px;
+
+}
+
+.jay{
+    background-color: white;
+    padding: 15px 10px;
+    margin: 0px 1px;
+
+}
+
+.but{
+    background-color: blueviolet;
+    padding: 0.2pc 3pc;
+    margin: 2pc 10pc;
+}
